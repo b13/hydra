@@ -49,9 +49,9 @@ Those headers will be added via a middleware to responses only for the correspon
 
 ## Credits
 
-Hydra is maintained by [b13 GmbH](https://b13.com/?utm_source=hydra&utm_medium=readme), Stuttgart, Germany.
+Hydra is maintained by [b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=hydra), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=hydra&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=hydra)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
