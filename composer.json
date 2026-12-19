@@ -2,7 +2,12 @@
 	"name": "b13/hydra",
 	"description": "Hydra - Allows adding response headers through site config.",
 	"type": "typo3-cms-extension",
-	"homepage": "https://b13.com",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=hydra",
+	"support": {
+		"docs": "https://github.com/b13/hydra#readme",
+		"source": "https://github.com/b13/hydra",
+		"issues": "https://github.com/b13/hydra/issues"
+	},
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"typo3/cms-core": "^13.4 || ^14.3",
