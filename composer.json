@@ -4,7 +4,7 @@
 	"type": "typo3-cms-extension",
 	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=hydra",
 	"support": {
-		"docs": "https://github.com/b13/hydra#readme",
+		"docs": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=hydra",
 		"source": "https://github.com/b13/hydra",
 		"issues": "https://github.com/b13/hydra/issues"
 	},
