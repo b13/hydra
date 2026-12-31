@@ -16,13 +16,11 @@ responseHeaders:
   Content-Security-Policy: "default-src 'self';"
   Referrer-Policy: "no-referrer-when-downgrade"
   X-Content-Type-Options: "nosniff"
-  X-Xss-Protection: "1; mode=block"
-  Feature-Policy: "camera 'none'; geolocation 'none'; microphone 'none'; payment 'none'"
   Permissions-Policy: "camera=(), geolocation=(), microphone=(), payment=()"
   X-Frame-Options: "SAMEORIGIN"
 ```
 
-To improve maintainability of header configuration with many parts like CSP or Feature-policy
+To improve maintainability of header configuration with many parts like `Permissions-Policy`,
 each header can be configured as a list. The list items will be concatenated to one string when the header is added.
 The above example could be rewritten like this:
 
@@ -31,12 +29,6 @@ responseHeaders:
   Content-Security-Policy: "default-src 'self';"
   Referrer-Policy: "no-referrer-when-downgrade"
   X-Content-Type-Options: "nosniff"
-  X-Xss-Protection: "1; mode=block"
-  Feature-Policy:
-    - "camera 'none';"
-    - "geolocation 'none';"
-    - "microphone 'none';"
-    - "payment 'none'"
   Permissions-Policy:
     - "camera=(),"
     - "geolocation=(),"
@@ -46,6 +38,15 @@ responseHeaders:
 ```
 
 Those headers will be added via a middleware to responses only for the corresponding site.
+
+## Content Security Policy
+
+TYPO3 can send a `Content-Security-Policy` header per site on its own, including nonces and violation
+reports. See the [TYPO3 documentation](https://docs.typo3.org/permalink/t3coreapi:content-security-policy)
+for the setup in `csp.yaml`.
+
+Use either TYPO3 or Hydra for this header, not both. Hydra adds its header to the one TYPO3 already sends,
+and browsers then enforce both policies, so only what both of them allow will load.
 
 ## Credits
 
